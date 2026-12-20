@@ -12,3 +12,11 @@ A public sandbox for practicing co-authored Git commits and pull requests.
 Use a GitHub-provided no-reply address to keep personal email addresses out of public commits.
 
 
+## Add a co-author on GitHub
+
+In the **Commit changes** dialog, put the credit in the extended description.
+Leave a blank line after any description text, then add one line per co-author.
+
+```text
+Co-authored-by: Name <email-associated-with-github-account>
+```
