@@ -11,5 +11,4 @@ A public sandbox for practicing co-authored Git commits and pull requests.
 
 Use a GitHub-provided no-reply address to keep personal email addresses out of public commits.
 
-Co-authored-by: MarselOtska <159770035+MarselOtska@users.noreply.github.com>
 
